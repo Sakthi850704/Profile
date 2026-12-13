@@ -5,7 +5,7 @@
 
 Cloud and DevOps professional with 6+ years of experience across cloud infrastructure, automation, cloud security, and enterprise environments.
 
-I focus on building secure, scalable, and reliable cloud infrastructure using AWS, Infrastructure as Code, container technologies, and cloud security tools.
+Hands-on experience in Azure identity and access with Microsoft Entra ID and RBAC, cloud security posture managementwithWiz, vulnerability management (CVE/CVSS-based prioritization and remediation), security controls (IAM/RBAC, WAF,Network Security Groups, SSL/TLS), OS patching and security updates across AWS, Azure and Oracle Cloudwith100%compliance, 24/7 CloudWatch monitoring, SLA/SLO management, incident response with RCA and post-mortems.
 
 ## 🛠️ Technical Skills
 
