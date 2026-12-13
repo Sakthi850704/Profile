@@ -62,8 +62,6 @@ I focus on building secure, scalable, and reliable cloud infrastructure using AW
 - Banking and financial services domain experience.
 - Enterprise technology and infrastructure exposure.
 
-> Note: The company names above may represent employers, clients, or project domains. Confirm the relationship and dates before publishing. Add detailed responsibilities only where they reflect your actual work.
-
 ## 🚀 Featured Projects
 
 - **AWS Security Automation:** Automating security configuration checks and remediation workflows.
