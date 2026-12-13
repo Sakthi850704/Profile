@@ -3,7 +3,7 @@
 
 ### AWS Cloud Security Engineer | AWS DevOps Engineer
 
-Cloud and DevOps professional with 4+ years of experience across cloud infrastructure, automation, cloud security, and enterprise environments.
+Cloud and DevOps professional with 6+ years of experience across cloud infrastructure, automation, cloud security, and enterprise environments.
 
 I focus on building secure, scalable, and reliable cloud infrastructure using AWS, Infrastructure as Code, container technologies, and cloud security tools.
 
@@ -42,7 +42,7 @@ I focus on building secure, scalable, and reliable cloud infrastructure using AW
 - Performed RDS upgrades, patching, and disaster recovery activities. 
 
 ### AWS Devops Engineer | SYSQIT Solutions | Pune | Remote
-**March 2022 – Sep 2024**
+**July 2020 – Sep 2024**
 ### Toy Zone – E - Commerce 
 **Sep 2023  – Sep 2024**
 - Deployed containerized applications using Docker, ECR, and Kubernetes (EKS).
@@ -57,7 +57,7 @@ I focus on building secure, scalable, and reliable cloud infrastructure using AW
 - Infrastructure, deployment, and operational support, where applicable to the actual role.
 
 ### TIAA — Banking / Financial Services
-**April 2022 – Dec 2022**
+**July 2020 – Dec 2022**
 
 - Banking and financial services domain experience.
 - Enterprise technology and infrastructure exposure.
